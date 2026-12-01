@@ -1,0 +1,59 @@
+{
+  "cart": {
+    "items": [
+      {
+        "id": "1",
+        "name": "T-Shirt",
+        "price": 350,
+        "category": "Clothing",
+        "quantity": 1
+      },
+      {
+        "id": "2",
+        "name": "Hoodie",
+        "price": 700,
+        "category": "Clothing",
+        "quantity": 1
+      },
+      {
+        "id": "3",
+        "name": "Watch",
+        "price": 850,
+        "category": "Accessories",
+        "quantity": 1
+      },
+      {
+        "id": "4",
+        "name": "Bag",
+        "price": 640,
+        "category": "Accessories",
+        "quantity": 1
+      }
+    ]
+  },
+  "campaigns": [
+    {
+      "id": "c1",
+      "name": "Fixed 100 THB Coupon",
+      "category": "Coupon",
+      "type": "FIXED_AMOUNT",
+      "amount": 100
+    },
+    {
+      "id": "o1",
+      "name": "15% Off Clothing On Top",
+      "category": "On Top",
+      "type": "CATEGORY_PERCENTAGE",
+      "targetCategory": "Clothing",
+      "percentage": 15
+    },
+    {
+      "id": "s1",
+      "name": "Every 300 get 40 Seasonal",
+      "category": "Seasonal",
+      "type": "EVERY_X_GET_Y",
+      "everyX": 300,
+      "discountY": 40
+    }
+  ]
+}
